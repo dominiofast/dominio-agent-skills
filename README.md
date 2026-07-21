@@ -57,6 +57,8 @@ As skills descrevem fluxos e regras de segurança. Elas não congelam nomes de f
 
 O manifesto está em `.codex-plugin/plugin.json`, o conector em `.mcp.json` e as skills em `skills/`. O plugin solicita OAuth no servidor `https://mcp.dominio.tech/mcp`.
 
+Os materiais sem credenciais para a submissão pública ficam em [`submission/README.md`](submission/README.md). Credenciais de revisão nunca são versionadas.
+
 ## Desenvolvimento
 
 ```sh
