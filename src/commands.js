@@ -11,7 +11,7 @@ function runNative(command, args, label) {
   if (!commandExists(command)) return { ok: false, missing: true, message: `${label} não está instalado ou não está no PATH.` };
   const result = run(command, args, { interactive: true });
   return result.status === 0
-    ? { ok: true }
+    ? { ok: true, message: `${label} configurado pelo comando nativo.` }
     : { ok: false, message: `${label} recusou a configuração (código ${result.status ?? "?"}).` };
 }
 
