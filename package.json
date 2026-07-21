@@ -1,0 +1,40 @@
+{
+  "name": "@dominio-tech/cli",
+  "version": "1.0.0",
+  "description": "CLI, skills e plugin oficiais do Domínio Tech para agentes de IA.",
+  "type": "module",
+  "bin": {
+    "dominio": "./bin/dominio.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "doctor": "node ./bin/dominio.js doctor"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "skills/",
+    "assets/",
+    ".codex-plugin/",
+    ".mcp.json",
+    "README.md",
+    "LICENSE",
+    "TRADEMARK.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dominiofast/dominio-agent-skills.git"
+  },
+  "homepage": "https://dominio.tech/gerenciar-com-ia",
+  "bugs": {
+    "url": "https://github.com/dominiofast/dominio-agent-skills/issues"
+  },
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

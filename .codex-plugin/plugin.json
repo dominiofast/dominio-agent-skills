@@ -1,0 +1,31 @@
+{
+  "name": "dominio-tech",
+  "version": "1.0.0",
+  "description": "Conecte agentes de IA ao ERP Domínio Tech com OAuth, skills operacionais e prévia antes de alterações.",
+  "homepage": "https://dominio.tech/gerenciar-com-ia",
+  "repository": "https://github.com/dominiofast/dominio-agent-skills",
+  "license": "MIT",
+  "keywords": ["restaurante", "erp", "mcp", "food-service", "gestão"],
+  "author": {
+    "name": "Domínio Tech",
+    "url": "https://dominio.tech"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Domínio Tech",
+    "shortDescription": "Consulte e gerencie seu restaurante com segurança.",
+    "longDescription": "Conecta o Codex e o ChatGPT ao ERP Domínio Tech. Consulte vendas e operação, prepare alterações com prévia e execute somente após confirmação explícita.",
+    "developerName": "Domínio Tech",
+    "category": "Productivity",
+    "capabilities": ["mcp", "skills"],
+    "websiteURL": "https://dominio.tech/gerenciar-com-ia",
+    "privacyPolicyURL": "https://dominio.tech/politica-privacidade",
+    "termsOfServiceURL": "https://dominio.tech/termos-de-uso",
+    "brandColor": "#F07825",
+    "composerIcon": "./assets/icone-dominio-tech.png",
+    "logo": "./assets/icone-dominio-tech.png",
+    "logoDark": "./assets/icone-dominio-tech.png",
+    "defaultPrompt": "Confirme a empresa conectada ao Domínio Tech e me ajude com a operação da loja. Antes de qualquer alteração, mostre a prévia e espere minha confirmação."
+  },
+  "mcpServers": "./.mcp.json"
+}

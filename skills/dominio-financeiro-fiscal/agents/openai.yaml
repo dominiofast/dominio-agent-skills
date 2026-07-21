@@ -1,0 +1,4 @@
+interface:
+  display_name: "Domínio: financeiro e fiscal"
+  short_description: "Contas, resultado e rotinas fiscais com segurança."
+  default_prompt: "Confirme a empresa e trate a solicitação financeira ou fiscal sem inventar valores."

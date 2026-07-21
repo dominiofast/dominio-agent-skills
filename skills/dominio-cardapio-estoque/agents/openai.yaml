@@ -1,0 +1,4 @@
+interface:
+  display_name: "Domínio: cardápio e estoque"
+  short_description: "Menu, produtos, insumos e movimentações com prévia."
+  default_prompt: "Confirme a empresa e cuide do cardápio ou estoque. Espere confirmação antes de alterar."

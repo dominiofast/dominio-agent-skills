@@ -1,0 +1,4 @@
+interface:
+  display_name: "Domínio: entregas e RH"
+  short_description: "Logística e gestão de pessoas com dados protegidos."
+  default_prompt: "Confirme a empresa e trate entregas ou RH com prévia e mínimo acesso a dados sensíveis."

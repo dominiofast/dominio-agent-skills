@@ -1,0 +1,4 @@
+interface:
+  display_name: "Domínio Tech"
+  short_description: "Opera o ERP Domínio Tech com segurança via MCP."
+  default_prompt: "Conecte ao Domínio Tech, confirme a empresa e execute a solicitação com prévia antes de alterações."

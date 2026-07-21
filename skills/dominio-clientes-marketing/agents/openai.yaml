@@ -1,0 +1,4 @@
+interface:
+  display_name: "Domínio: clientes e marketing"
+  short_description: "Clientes, avaliações, promoções e campanhas responsáveis."
+  default_prompt: "Confirme a empresa, minimize dados pessoais e mostre público e conteúdo antes de enviar."

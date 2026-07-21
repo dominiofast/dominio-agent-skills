@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dominio-tech": {
+      "url": "https://mcp.dominio.tech/mcp",
+      "auth": "oauth"
+    }
+  }
+}

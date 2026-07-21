@@ -1,0 +1,4 @@
+interface:
+  display_name: "Domínio: vendas e operação"
+  short_description: "Vendas, pedidos, caixa e rotina diária via MCP."
+  default_prompt: "Confirme a empresa e analise vendas ou operação. Mostre prévia antes de qualquer alteração."
